@@ -1,4 +1,4 @@
-/*Name: Malaka
+/*Name: Gabriela Malaka
 Date: November 28, 2026
 Assignment: SDC320 3.8 Course Project: Class Implementation
 Description: Concrete task class inheriting from Task. Represents
