@@ -25,18 +25,23 @@ namespace ToDoListApp
                 {
                     case 1:
                         // Add a new task
+                        toDoList.AddTask();
                         break;
                     case 2:
                         // Mark a task as completed
+                        toDoList.MarkAsDone();
                         break;
                     case 3:
                         // Update an existing task
+                        toDoList.UpdateTask();
                         break;
                     case 4:
                         // Display all tasks
+                        toDoList.DisplayAll();
                         break;
                     case 5:
                         running = false;
+                        Console.WriteLine("Exiting the application. Goodbye!");
                         break;
                     default:
                         Console.WriteLine("Invalid choice. Please try again.");

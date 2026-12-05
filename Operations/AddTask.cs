@@ -31,7 +31,7 @@ namespace ToDoListApp
             try
             {
                 ToDoTask newTask = new ToDoTask(0, description.Trim());
-                dataManager.CreateTask(newTask);
+                dataManager.AddTask(newTask);
                 Console.WriteLine("Task added successfully.");
             }
             catch (SQLiteException ex)

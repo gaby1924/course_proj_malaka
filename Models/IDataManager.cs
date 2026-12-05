@@ -10,7 +10,7 @@ namespace ToDoListApp
 {
     public interface IDataManager
     {
-        void CreateTask(ToDoTask task);
+        void AddTask(ToDoTask task);
         List<ToDoTask> ReadTasks();
         void UpdateTask(ToDoTask task);
         void MarkAsDone(int taskId);

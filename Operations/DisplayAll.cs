@@ -33,7 +33,7 @@ namespace ToDoListApp
 
                 foreach (ToDoTask task in tasks)
                 {
-                    Console.WriteLine(task.Display());
+                    Console.WriteLine(task.DisplayTask());
                 }
             }
             catch (SQLiteException ex)
