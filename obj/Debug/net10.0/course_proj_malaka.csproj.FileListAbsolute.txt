@@ -1,0 +1,6 @@
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.GeneratedMSBuildEditorConfig.editorconfig
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.AssemblyInfoInputs.cache
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.AssemblyInfo.cs
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.csproj.CoreCompileInputs.cache
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.sourcelink.json
+C:\ADV OOP IN C#\course_proj_malaka\obj\Debug\net10.0\course_proj_malaka.csproj.AssemblyReference.cache
