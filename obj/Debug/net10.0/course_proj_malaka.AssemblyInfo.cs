@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("course_proj_malaka")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0d1e5f897d3938bb5ceea6a369355530ca9754c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e81cb4e6f5379a98f3c91bf88bbf2b1f8748515b")]
 [assembly: System.Reflection.AssemblyProductAttribute("course_proj_malaka")]
 [assembly: System.Reflection.AssemblyTitleAttribute("course_proj_malaka")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -10,18 +10,18 @@ using System.Linq;
 
 namespace ToDoListApp
 {
-    public class MarkAsDoneOperation
+    public class MarkAsDone
     {
         private readonly IDataManager dataManager;
 
-        public MarkAsDoneOperation(IDataManager dataManager)
+        public MarkAsDone(IDataManager dataManager)
         {
             this.dataManager = dataManager;
         }
 
         public void Execute()
         {
-            DisplayTasksOperation displayOp = new DisplayTasksOperation(dataManager);
+            DisplayAll displayOp = new DisplayAll(dataManager);
             displayOp.Execute();
 
             List<ToDoTask> tasks;
@@ -58,7 +58,7 @@ namespace ToDoListApp
             {
                 taskToComplete.IsCompleted = true;
                 dataManager.UpdateTask(taskToComplete);
-                dataManager.DeleteTask(taskId);
+                dataManager.MarkAsDone(taskId);
                 Console.WriteLine($"Task #{taskId} marked as done and removed from the list.");
             }
             catch (SQLiteException ex)

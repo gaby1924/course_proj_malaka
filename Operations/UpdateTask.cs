@@ -10,19 +10,19 @@ using System.Linq;
 
 namespace ToDoListApp
 {
-    public class UpdateTaskOperation
+    public class UpdateTask
     {
         private readonly IDataManager dataManager;
 
-        public UpdateTaskOperation(IDataManager dataManager)
+        public UpdateTask(IDataManager dataManager)
         {
             this.dataManager = dataManager;
         }
 
         public void Execute()
         {
-            DisplayTasksOperation displayOp = new DisplayTasksOperation(dataManager);
-            displayOp.Execute();
+            DisplayAll displayAll = new DisplayAll(dataManager);
+            displayAll.Execute();
 
             List<ToDoTask> tasks;
             try

@@ -39,7 +39,7 @@ namespace ToDoListApp
             }
         }
 
-        public void CreateTask(ToDoTask task)
+        public void AddTask(ToDoTask task)
         {
             using (SQLiteConnection conn = new SQLiteConnection(connectionString))
             {
@@ -104,16 +104,17 @@ namespace ToDoListApp
             }
         }
 
-        public void DeleteTask(int taskId)
+        public void MarkAsDone(int taskId)
         {
             using (SQLiteConnection conn = new SQLiteConnection(connectionString))
             {
                 conn.Open();
-                string deleteQuery = @"
-                    DELETE FROM Tasks
+                string updateQuery = @"
+                    UPDATE Tasks
+                    SET IsCompleted = 1
                     WHERE TaskID = @TaskID;";
 
-                using (SQLiteCommand cmd = new SQLiteCommand(deleteQuery, conn))
+                using (SQLiteCommand cmd = new SQLiteCommand(updateQuery, conn))
                 {
                     cmd.Parameters.AddWithValue("@TaskID", taskId);
                     cmd.ExecuteNonQuery();

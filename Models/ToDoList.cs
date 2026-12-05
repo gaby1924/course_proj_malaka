@@ -14,19 +14,19 @@ namespace ToDoListApp
     {
         private List<ToDoTask> tasks;
         private readonly IDataManager dataManager;
-        private readonly AddTaskOperation addTaskOperation;
-        private readonly DisplayTasksOperation displayTasksOperation;
-        private readonly UpdateTaskOperation updateTaskOperation;
-        private readonly MarkAsDoneOperation markAsDoneOperation;
+        private readonly AddTask addTask;
+        private readonly DisplayAll displayAll;
+        private readonly UpdateTask updateTask;
+        private readonly MarkAsDone markAsDone;
 
         public ToDoList(IDataManager dataManager)
         {
             this.dataManager = dataManager;
             tasks = new List<ToDoTask>();
-            addTaskOperation = new AddTaskOperation(dataManager);
-            displayTasksOperation = new DisplayTasksOperation(dataManager);
-            updateTaskOperation = new UpdateTaskOperation(dataManager);
-            markAsDoneOperation = new MarkAsDoneOperation(dataManager);
+            addTask = new AddTask(dataManager);
+            displayAll = new DisplayAll(dataManager);
+            updateTask = new UpdateTask(dataManager);
+            markAsDone = new MarkAsDone(dataManager);
             LoadTasks();
         }
 
@@ -45,25 +45,25 @@ namespace ToDoListApp
 
         public void AddTask()
         {
-            addTaskOperation.Execute();
+            addTask.Execute();
             LoadTasks();
         }
 
-        public void DisplayTasks()
+        public void DisplayAll()
         {
-            displayTasksOperation.Execute();
+            displayAll.Execute();
             LoadTasks();
         }
 
         public void UpdateTask()
         {
-            updateTaskOperation.Execute();
+            updateTask.Execute();
             LoadTasks();
         }
 
         public void MarkAsDone()
         {
-            markAsDoneOperation.Execute();
+            markAsDone.Execute();
             LoadTasks();
         }
     }
